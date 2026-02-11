@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Maze Runner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+ <center><h1>Corriendo por la Verdad: Un Análisis Profundo de la Saga The Maze Runner</h1></center> 
+ <center><img src = "yTbPPmLAn7DiiM0sPYfZduoAjB.jpg" width = "600" height = "500"> </center>
+ <p>Desde que Thomas despertó en el ascensor sin memoria, rodeado de desconocidos y muros gigantescos, The Maze Runner (El Corredor del Laberinto) se consolidó como una de las piedras angulares de la literatura distópica juvenil.
+Pero la obra de James Dashner (y su adaptación cinematográfica) es mucho más que adolescentes corriendo por sus vidas. Es una exploración brutal sobre la psicología humana, la ética científica y el valor de la libertad. 
+A continuación, desglosamos los pilares que hacen de esta saga una historia inolvidable.</p>
+<hr>
+
+<section><h2>El Dilema Moral: ¿Es C.R.U.E.L. realmente buena?</h2>
+<p>El conflicto central de la saga no es contra los "Penitentes" (Grievers) o el clima apocalíptico, sino contra una ideología.
+ La organización C.R.U.E.L. (Catástrofe y Ruina Universal: Experimento Letal) opera bajo una premisa utilitarista aterradora: "El fin justifica los medios".
+La saga nos obliga a preguntarnos: ¿Es aceptable torturar y sacrificar a una generación de niños para salvar a la humanidad de la extinción? A lo largo de la historia, la línea entre villanos y salvadores se desdibuja.
+ No luchan por poder, luchan por una cura contra "La Llamarada". Este matiz gris es lo que eleva la trama, alejándola de la típica lucha del bien contra el mal y convirtiéndola en un debate ético sobre el costo de la supervivencia.</p>
+</section>
+
+ <hr>
+
+<section><h2>La Dinámica del Grupo: Lealtad y Sacrificio en el Claro</h2>
+<p>A diferencia de otras distopías donde el protagonista es un "elegido" solitario, The Maze Runner brilla por su enfoque en la comunidad. El Claro (The Glade) es una sociedad funcional con reglas, jerarquías y, sobre todo, hermandad.
+
+Thomas: representa la curiosidad y el cambio; es el catalizador que rompe el status quo.
+
+Newt: es el corazón emocional y la voz de la razón, cuyo destino marca el punto de quiebre emocional de la saga.
+
+Minho: encarna la valentía física y la lealtad inquebrantable.
+
+Teresa, por otro lado, introduce la traición compleja, recordándonos que en la guerra, las lealtades pueden ser fatales.
+La saga nos enseña que la supervivencia no sirve de nada si se pierde la humanidad en el proceso.</p>
+</section>
+
+<center><img src = "Maze-runner-1-chicos.jpg" width = "500" height = "300"></center>
+
+<hr>
+
+<section><h2>Más Allá de los Muros: Simbolismo del Laberinto y la Prueba</h2>
+<p>El Laberinto es una metáfora poderosa de la adolescencia y el control. Los Muros representan la ignorancia y la protección paternalista: mientras estás dentro, estás "seguro" pero prisionero.
+ Salir al Laberinto es enfrentarse al mundo real, peligroso y letal.
+ Cuando la historia se traslada a "La Prueba" (The Scorch Trials), el escenario cambia del orden opresivo al caos absoluto. Si el Laberinto era un test de inteligencia y orden, el desierto es un test de resistencia emocional. 
+ Dashner utiliza estos entornos para despojar a los personajes de sus capas hasta dejar solo su instinto más básico, mostrando cómo el entorno moldea nuestra moralidad.</p>
+</section>
+
+ <hr>
+
+<section><h2>El Legado de la Saga: ¿Un Final Digno para la Distopía Juvenil?</h2>
+<p>The Maze Runner llegó en el auge de las adaptaciones Young Adult (junto a Los Juegos del Hambre y Divergente), pero logró diferenciarse por su atmósfera de terror y misterio. 
+No se centró en un triángulo amoroso forzado, sino en la adrenalina y la amistad platónica.
+El final de la saga, tanto en los libros como en las películas, deja un sabor agridulce. No hay una solución mágica donde todos se salvan. 
+El desenlace refuerza el mensaje final: el mundo no siempre se puede arreglar, a veces solo queda salvar a quienes tienes al lado y empezar de nuevo. Es un cierre maduro para una generación que creció leyendo sobre futuros rotos.</p>
+</section>
+ 
+<p>The Maze Runner es una carrera vertiginosa que comienza con misterio y termina con lágrimas. Nos recuerda que, aunque el mundo esté en llamas, la esperanza reside en la lealtad hacia nuestros amigos.</p>
+<center><img src = "maze-runner.jpg" width = "500" height = "300"></center>
+<section>
+    <h2>Recursos Adicionales</h2>
+    <p>Si quieres profundizar más en los secretos del Laberinto y C.R.U.E.L., te recomendamos visitar los siguientes sitios:</p>
+    
+    <ul class="character-list">
+        <li>
+            <strong>Wiki oficial de la saga:</strong> 
+            <a href="https://mazerunner.fandom.com/es/wiki/Wiki_Maze_Runner" target="_blank" style="color: var(--muted-teal);">The Maze Runner Fandom</a>
+        </li>
+        <li>
+            <strong>Sitio del autor James Dashner:</strong> 
+            <a href="https://www.jamesdashner.com/" target="_blank" style="color: var(--muted-teal);">JamesDashner.com</a>
+        </li>
+        <li>
+            <strong>Análisis de la película en IMDb:</strong> 
+            <a href="https://www.imdb.com/title/tt1790809/" target="_blank" style="color: var(--muted-teal);">Ficha técnica y críticas en IMDb</a>
+        </li>
+    </ul>
+</section>
+</body>
+</html>
